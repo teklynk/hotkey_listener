@@ -23,7 +23,8 @@ If you can script it, then you can run it with a keyboard shortcut.
 ```bash
 cd ~/hotkey_listener
 source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
 ```
 
 ## Add a Launcher Script: run.sh
