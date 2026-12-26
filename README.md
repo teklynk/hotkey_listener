@@ -23,7 +23,7 @@ If you can script it, then you can run it with a keyboard shortcut.
 ```bash
 cd ~/hotkey_listener
 source .venv/bin/activate
-pip install pynput
+pip install -r requirements.txt
 ```
 
 ## Add a Launcher Script: run.sh
